@@ -15,7 +15,7 @@
           pname = "shengos-daemon";
           version = builtins.elemAt (builtins.match "([^\n]*\n)*version: ([0-9]+\\.[0-9]+\\.[0-9]+)\n?" (builtins.readFile ./version.yaml)) 1;
           src = self;
-          vendorHash = "sha256-VY3XEXwTv94nfbNVs8Ji8QRToToLC8X+vFED44BJhTY=";
+          vendorHash = "sha256-ewY0GfC0C0c7sg7kari2ffXHfPxG20CFgX2LX11UPTs=";
           subPackages = [ "." ];
           ldflags = [ "-s" "-w" ];
           meta = {
