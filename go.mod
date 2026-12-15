@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/eclipse/paho.golang v0.24.0
-	github.com/go-openapi/testify/v2 v2.8.2
+	github.com/go-openapi/testify/v2 v2.9.0
 	github.com/jasonkwh/envconfig v1.0.6
 	github.com/jasonkwh/perf v1.0.2
 	github.com/spf13/cobra v1.10.2
